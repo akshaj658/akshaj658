@@ -15,17 +15,14 @@
 <td align="center">
   <img src="https://img.shields.io/badge/CS%20Student-0D1117?style=for-the-badge&labelColor=0A1628&color=1A4A8A" alt="CS Student" />
   <br>
-  <sub>theory into projects</sub>
 </td>
 <td align="center">
   <img src="https://img.shields.io/badge/Full%20Stack%20Dev-0D1117?style=for-the-badge&labelColor=0A1628&color=2979D4" alt="Full Stack Dev" />
   <br>
-  <sub>APIs into products</sub>
 </td>
 <td align="center">
   <img src="https://img.shields.io/badge/ML%20Learner-0D1117?style=for-the-badge&labelColor=0A1628&color=58A6FF" alt="ML Learner" />
   <br>
-  <sub>math into models</sub>
 </td>
 </tr>
 </table>
@@ -106,9 +103,6 @@ I like tools that help people think, decide, learn, compete, or work better.
 
 <div align="center">
 
-```text
-build small, learn fast, keep shipping
-```
 
 ![Profile Views](https://komarev.com/ghpvc/?username=akshaj658&color=1A4A8A&style=flat-square&label=profile+views)
 
