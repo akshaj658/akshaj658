@@ -71,7 +71,7 @@ I like tools that help people think, decide, learn, compete, or work better.
 
 | iffy.ai | Esports Manager | exHacker |
 | --- | --- | --- |
-| AI platform for exploring ideas and outcomes.<br><br>`React` `Node.js` `Express` | Tournament and team management for esports.<br><br>`React` `Express` `MySQL` | Hackathon Assistant which helps you build and explore your problem statement.<br><br>`ML` `Backend` |
+| AI platform for exploring ideas and outcomes.<br><br>`React` `Node.js` `Express` | Tournament and team management for esports.<br><br>`React` `Express` `MySQL` | Hackathon Assistant which helps you build and explore your problem statement.<br><br>`Generative AI` `Agentic AI` |
 
 ---
 
