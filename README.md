@@ -55,7 +55,7 @@ I like tools that help people think, decide, learn, compete, or work better.
 
 | Real Projects | Deep Work | Builder Mode |
 | --- | --- | --- |
-| Full-stack apps and AI tools.<br><br>`React` `Node.js` `MySQL` `Java` | Fundamentals before hype.<br><br>`ML` `DSA` `System Design` `Backend` | Small versions of big ideas.<br><br>`Projects` `Consistency` `Growth` |
+| Full-stack apps and AI tools.<br><br>`React` `Node.js` `MySQL` `Java` | Fundamentals before hype.<br><br>`ML` `DSA` `Backend` | Small versions of big ideas.<br><br>`Projects` `Consistency` `Growth` |
 
 ---
 
