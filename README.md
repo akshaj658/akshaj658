@@ -71,10 +71,9 @@ I like tools that help people think, decide, learn, compete, or work better.
 
 | Project | Description |
 |----------|------------|
-| **exHacker** | AI-powered hackathon copilot that analyzes problem statements, generates innovative solutions, ranks ideas, and guides teams from concept to execution. <br><br> `Generative AI` `Agentic AI` `LangGraph` `LLMs` |
-| **iffy.ai** | AI-powered idea exploration platform that helps users validate concepts, analyze possibilities, and discover potential outcomes. <br><br> `React` `Node.js` `Express` |
-| **Esports Manager** | Comprehensive tournament and team management platform for organizing esports competitions, player rosters, and match workflows. <br><br> `React` `Express` `MySQL` |
-
+| **exHacker** | AI-powered hackathon copilot that analyzes problem statements, generates and ranks innovative solutions, and guides teams from concept to execution. <br><br> `Generative AI` `Agentic AI` `LangGraph` `LLMs` |
+| **StadiumIQ** | AI-powered stadium operations platform combining machine learning and generative AI for operational cost estimation, crowd management, security, staffing, and real-time venue recommendations. <br><br> `Python` `Flask` `scikit-learn` `Gemini` `SQLite` |
+| **SynchroRAG** | Multimodal temporal retrieval system that ingests video, audio, images, and PDFs, extracts cross-modal evidence, aligns it into timestamped semantic events, and retrieves answers through a temporal knowledge graph with provenance. <br><br> `Python` `FastAPI` `React` `Qdrant` `Whisper` `OCR` `VLMs` |
 ---
 
 ## GitHub Pulse
