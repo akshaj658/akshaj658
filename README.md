@@ -96,15 +96,14 @@ I like tools that help people think, decide, learn, compete, or work better.
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" />
   </a>
   <a href="https://github.com/akshaj658">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
   </a>
 </p>
 
----
+<p>
+  <code>Open to collaborations, interesting projects, and building cool things.</code>
+</p>
 
-<div align="center">
-
-
-![Profile Views](https://komarev.com/ghpvc/?username=akshaj658&color=1A4A8A&style=flat-square&label=profile+views)
+<img src="https://komarev.com/ghpvc/?username=akshaj658&color=1A4A8A&style=flat-square&label=profile+views" alt="Profile Views" />
 
 </div>
